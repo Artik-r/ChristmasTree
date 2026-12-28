@@ -1,0 +1,14 @@
+
+### 2. Create `.gitignore`
+
+Right-click **ChristmasTree** → **New File** → name it `.gitignore`.
+
+Paste this:
+
+```gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
